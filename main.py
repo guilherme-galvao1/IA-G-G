@@ -80,7 +80,7 @@ if arquivo:
   else:
      st.error("Formato de arquivo não suportado")
 
-  st.succes("Arquivo carregado com sucesso!")
+  st.success("Arquivo carregado com sucesso!")
   st.write("Prévia dos dados:")
   st.dataframe(df.head())
 
