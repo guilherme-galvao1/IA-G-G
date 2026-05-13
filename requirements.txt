@@ -1,6 +1,9 @@
-pandas
-numpy
-streamlit
-sentence_transformers
+fastapi
+uvicorn
+sentence-transformers
+torch
+transformers
+accelerate
 scikit-learn
-keybert
+numpy
+unidecode
